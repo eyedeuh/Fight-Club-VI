@@ -19,6 +19,10 @@
 
 **[Download the latest release](../../releases/latest)**
 
+<a href="https://youtu.be/xQdVZmiSxWg"><img src="images/trailer.jpg" width="90%" alt="Watch the Fight Club VI trailer"></a>
+
+**[Watch the trailer](https://youtu.be/xQdVZmiSxWg)**
+
 </div>
 
 ---
