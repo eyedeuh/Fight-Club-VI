@@ -4,10 +4,13 @@
 
 # FIGHT CLUB VI
 
-![Version](https://img.shields.io/badge/version-0.3.1%20beta-b77ff0?style=flat-square)
-![GTA VI](https://img.shields.io/badge/GTA%20VI-1.0.2.1%20(Xbox%20build)-1a1a1a?style=flat-square)
-![Runner](https://img.shields.io/badge/tested%20on-LARP%204.7%20%2B%20ViceHook-1a1a1a?style=flat-square)
-![Single player](https://img.shields.io/badge/story%20mode-only-1a1a1a?style=flat-square)
+![Release](https://img.shields.io/badge/release-v0.3.1%20beta-b77ff0?style=for-the-badge&labelColor=555555)
+![License](https://img.shields.io/badge/license-all%20rights%20reserved-8a2be2?style=for-the-badge&labelColor=555555)
+![Story mode](https://img.shields.io/badge/story%20mode-only-1b1b20?style=for-the-badge&labelColor=555555)
+
+![GTA VI](https://img.shields.io/badge/GTA%20VI-1.0.2.1-1b1b20?style=for-the-badge&labelColor=555555)
+![Tested on](https://img.shields.io/badge/tested%20on-LARP%204.7-1b1b20?style=for-the-badge&labelColor=555555)
+![ViceHook](https://img.shields.io/badge/needs-ViceHook-1b1b20?style=for-the-badge&labelColor=555555)
 
 > *Leonida has a fight scene. You just have to find it.*
 >
@@ -47,18 +50,16 @@
 
 ## THE CLUBS
 
-| The Cage | B.A.M. Backyard | Under the Causeway |
-| :---: | :---: | :---: |
-| ![The Cage](images/the-cage.jpg) | ![B.A.M. Backyard](images/backyard.jpg) | ![Under the Causeway](images/causeway.jpg) |
+<img src="images/the-cage.jpg" width="32%" alt="The Cage"> <img src="images/backyard.jpg" width="32%" alt="B.A.M. Backyard"> <img src="images/causeway.jpg" width="32%" alt="Under the Causeway">
 
-![Fight Club pins on the map](images/map.png)
+*The Cage* &nbsp;✣&nbsp; *B.A.M. Backyard* &nbsp;✣&nbsp; *Under the Causeway*
+
+<img src="images/map.png" width="80%" alt="Fight Club pins on the map">
 
 ## FIGHT NIGHT
 
-| | |
-| :---: | :---: |
-| ![A fight at the B.A.M. Backyard](images/fight-backyard.jpg) | ![A fight under the Causeway](images/fight-causeway.jpg) |
-| ![Knockout at the Backyard](images/knockout.jpg) | ![Knockout under the Causeway](images/knockout-causeway.jpg) |
+<img src="images/fight-backyard.jpg" width="49%" alt="A fight at the B.A.M. Backyard"> <img src="images/fight-causeway.jpg" width="49%" alt="A fight under the Causeway">
+<img src="images/knockout.jpg" width="49%" alt="Knockout at the Backyard"> <img src="images/knockout-causeway.jpg" width="49%" alt="Knockout under the Causeway">
 
 </div>
 
@@ -70,7 +71,7 @@
 
 </div>
 
-✣ GTA VI, Xbox Series build **1.0.2.1**, running on PC through **LARP** with **ViceHook** loaded  
+✣ GTA VI **1.0.2.1** on PC through **LARP**, with **ViceHook** loaded  
 ✣ Tested on **LARP 4.7**. Fight Club does nothing on other builds.
 
 ---
