@@ -13,8 +13,6 @@
 ![LARP](https://img.shields.io/badge/runs%20on-LARP-1b1b20?style=for-the-badge&labelColor=555555)
 ![ViceHook](https://img.shields.io/badge/needs-ViceHook-1b1b20?style=for-the-badge&labelColor=555555)
 
-> *Leonida has a fight scene. You just have to find it.*
->
 > After 10 PM three spots come alive: the crowd shows up, the lights go on and the radio starts.
 > Talk to Abel and walk in. **No menus. No trainer. Just you and the card.**
 
@@ -221,7 +219,5 @@ Full license texts are in `LICENSE.md` and `FightClub\THIRD-PARTY-NOTICES.txt`.
 Do not re-upload, redistribute, or reuse any part of this mod without permission.
 
 Fight Club VI is a single player mod. It includes no game files and is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
-
-**veil studios by eyedeuh**
 
 </div>
