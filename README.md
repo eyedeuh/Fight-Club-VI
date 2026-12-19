@@ -14,7 +14,7 @@
 ![ViceHook](https://img.shields.io/badge/needs-ViceHook-1b1b20?style=for-the-badge&labelColor=555555)
 
 > After 10 PM three spots come alive: the crowd shows up, the lights go on and the radio starts.
-> Talk to Abel and walk in. **No menus. No trainer. Just you and the card.**
+> Talk to Abel & walk in. **No menus. No trainer.**
 
 **[Download the latest release](../../releases/latest)**
 
