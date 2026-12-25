@@ -4,7 +4,7 @@
 
 # FIGHT CLUB VI
 
-![Release](https://img.shields.io/badge/release-v0.3.12%20beta-b77ff0?style=for-the-badge&labelColor=555555)
+![Release](https://img.shields.io/badge/release-v0.6.0%20beta-b77ff0?style=for-the-badge&labelColor=555555)
 ![License](https://img.shields.io/badge/license-all%20rights%20reserved-8a2be2?style=for-the-badge&labelColor=555555)
 ![Story mode](https://img.shields.io/badge/story%20mode-only-1b1b20?style=for-the-badge&labelColor=555555)
 
@@ -13,8 +13,8 @@
 ![LARP](https://img.shields.io/badge/runs%20on-LARP-1b1b20?style=for-the-badge&labelColor=555555)
 ![ViceHook](https://img.shields.io/badge/needs-ViceHook-1b1b20?style=for-the-badge&labelColor=555555)
 
-> After 10 PM three spots come alive: the crowd shows up, the lights go on and the radio starts.
-> Talk to Abel & walk in. **No menus. No trainer.**
+> After 10 PM four spots come alive: the crowd shows up, the lights go on and the radio starts.
+> Talk to Abel and walk in. **No menus. No trainer. Just you and the card.**
 
 **[Download the latest release](../../releases/latest)**
 
@@ -23,6 +23,71 @@
 **[Watch the trailer](https://youtu.be/xQdVZmiSxWg)**
 
 </div>
+
+---
+
+<div align="center">
+
+## WHAT'S NEW IN 0.6
+
+</div>
+
+### NEW VENUE
+
+✣ **The Rooftop:** a round ring on a helipad high over the city. The pin sits at the elevator down on the street  
+
+### FOUR MAN
+
+✣ **Four in the ring, last one standing:** you and three fighters, everyone against everyone. The winner takes the whole pot. It's offered next to Stay and Leave once you've had a fight  
+
+### FIGHTERS
+
+✣ **Records mean something:** a fighter's wins and losses decide how good he is. Idea from [Aries (ywsav)](https://github.com/ywsav), who makes Boom Bop Bam  
+✣ **They come to you:** fighters throw more punches instead of waiting for you to swing first  
+✣ **No more counter only fighters:** every fighter swings, blocks less and for shorter  
+✣ **Styles that feel different:** Boxers and Scrappers each fight with their own move set  
+✣ **Knockouts that count:** a fighter still down after 5 seconds on his first knockdown is out. On a second one, or when he's hurt, it's 3.5 seconds. The count waits until he's really on the ground  
+
+### SMOOTHER
+
+✣ **Venues load in lighter:** lights, props and the crowd come in one at a time instead of all at once  
+✣ **The right station right away:** the speakers and the cars are told their station, so there's no more searching for it  
+✣ **No more black screen:** the screen comes back if the night ends right before your next fight  
+✣ **Big purses are safe:** if your wallet is full, Abel holds the rest and it goes to your BuckMe at the end of the night  
+✣ **No strangers in the ring:** fighters from the undercard don't get left behind  
+
+### THE CROWD
+
+✣ **They film it:** when a fight heats up, people in the crowd pull out their phones and record  
+
+### FITS THE GAME BETTER
+
+✣ **The game's own messages and text sound**  
+✣ **Abel texts at nightfall:** not every time you load in at night  
+✣ **Pins clear at the club** and come back when you leave  
+✣ **Works with Agii's Euphoria:** Agnar's latest Euphoria update leaves Fight Club's fighters alone. Big thanks to Agnar for the fix and the shout out  
+✣ **Gloves pin on Vodka with other mods:** the gloves show even when another mod adds its own map pins
+
+---
+
+<div align="center">
+
+## ALSO NEW SINCE 0.3.13
+
+</div>
+
+✣ **Back up quicker:** a healthy fighter starts getting up sooner after a knockdown  
+✣ **Messages moved:** Fight Club's messages sit under your cash and bank, not on top of them  
+
+---
+
+<div align="center">
+
+## WHAT'S NEW IN 0.3.13
+
+</div>
+
+✣ **Works with VISE again:** with VISE installed, Abel, the crowd and the fighters now show up (only cars and lights did)  
 
 ---
 
@@ -53,11 +118,12 @@
 
 </div>
 
-✣ **Three fight clubs:** *The Cage* inside a warehouse, the *B.A.M. Backyard* ring and *Under the Causeway* on the beach under the bridge. All three are on your map.  
+✣ **Four fight clubs:** *The Cage* inside a warehouse, the *B.A.M. Backyard* ring, *Under the Causeway* on the beach under the bridge and *The Rooftop* on a helipad over the city. All four are on your map.  
 ✣ **A card every night:** three fights as a Rookie, up to six as you climb, closing with a main event. Once you're a Headliner it's the champion, for the belt.  
+✣ **Four man:** you and three fighters in one ring, everyone against everyone. The last one standing takes the whole pot.  
 ✣ **After Hours:** won the whole card and still want more? Abel runs up to three extra fights for half the purse.  
 ✣ **Fighters with a style:** Brawlers press, Boxers pick their shots, Scrappers are fast but can't take one. They gas out, catch their breath and go desperate when they're losing.  
-✣ **Knockdowns:** drop a fresh fighter early and he goes down for the count, then gets back up. You still have to finish the job.  
+✣ **Knockdowns:** stay down past the count and it's over. 5 seconds on a first knockdown, 3.5 on the second or when he's hurt.  
 ✣ **Fists only:** pull a weapon on someone and it's knocked out of their hands.  
 ✣ **Shirts off:** your top comes off when you step in, and goes back on when you leave.  
 ✣ **Cinematic camera:** the walkout, a slow push across the ring before the bell and a slow motion knockout.  
@@ -123,7 +189,7 @@
 ### Vodka
 
 1. **Close the game.**
-2. From `FightClubVI-0.3.12-beta.zip`, copy **`fight_club.dll`** and the **`FightClub`** folder into your Vodka folder's `mods\`, so you end up with `mods\fight_club.dll` and `mods\FightClub\`.
+2. From `FightClubVI-0.6.0-beta-VODKA.zip`, copy **`fight_club.dll`** and the **`FightClub`** folder into your Vodka folder's `mods\`, so you end up with `mods\fight_club.dll` and `mods\FightClub\`.
 3. Start the game and head to a Fight Club pin after 10 PM. Abel is waiting.
 
 ### LARP
@@ -131,10 +197,10 @@
 1. **Close the game.**
 2. Copy **`fight_club.dll`** into your LARP folder's `bin\mods\`.
 3. Copy the **`FightClub`** folder into your LARP folder's `mods\`, so you end up with `mods\FightClub\`.
-4. **On LARP VI:** grab `FightClubVI-0.3.12-beta-LARP-VI.zip` instead and extract it straight into your LARP folder. Its `bin\` and `mods\` folders put everything in place, gloves map icon included.
+4. **On LARP VI:** grab `FightClubVI-0.6.0-beta-LARP-VI.zip` instead and extract it straight into your LARP folder. Its `bin\` and `mods\` folders put everything in place, gloves map icon included.
 5. Start the game and head to a Fight Club pin after 10 PM. Abel is waiting.
 
-✣ **Update:** close the game and copy the new files over the old ones. Your record, settings and venues stay.  
+✣ **Update:** close the game and copy the new files over the old ones. Your record and settings stay. If you made your own changes to `venues.txt`, keep a copy first.  
 ✣ **Uninstall:** close the game and delete `fight_club.dll` and the `FightClub` folder (and on LARP VI, the `32858a72a9feb2b4_...fightclub_gloves.dds` file in `bin\texture-replace\`).
 
 ---
@@ -176,7 +242,7 @@ Everything lives in `mods\FightClub\settings.ini`.
 
 </div>
 
-✣ **Agii's Euphoria:** not compatible at this time. Euphoria changes the health of every fighter it grabs, so fights can end in one hit or fighters keep getting back up. Turn Euphoria off for fight nights until an update lands.  
+✣ **Screens gone after Alt+Tab or in borderless:** there's a fix. Close the game, open `ViceHook.ini` (next to `ViceHook.dll`, make it if it isn't there) and add these two lines at the bottom: `[overlay]` and under it `in_frame=1`. Tested on Vodka. If you also run Muzzle Blast, pick one or the other, the two together can cut your frames in half during gunfights.  
 ✣ **The warehouse speaker:** it doesn't make a sound inside the warehouse, so the music there comes from the cars.  
 ✣ **The warehouse cage:** sometimes slow to load. Abel tells you they're still setting up.  
 ✣ **Purses with $0 on you:** the game can only add to cash you already carry, so the purse is held until you have cash, or goes to your BuckMe at the end of the night.  
@@ -210,6 +276,7 @@ Made by **eyedeuh** (Veil Studios).
 ✣ **KillianG**, [gta6-mod-sdk](https://github.com/KillianG/gta6-mod-sdk), and **letilav0**, [VISE](https://github.com/letilav0/VISE): how the wallet is reached, the code Kerosene's wallet is built on, and how the map icon is drawn. MIT.  
 ✣ **jack and the modsdk authors**, mod-sdk: how the game's own money transactions are made (cash and BuckMe). MIT.  
 ✣ **The Fight-Club-GTA6 plugin's notes:** the fix that stands a fighter up straight.  
+✣ **[Aries (ywsav)](https://github.com/ywsav)**, Boom Bop Bam: the idea that a fighter's record decides how good he is. No code used.  
 ✣ **Vernon Adams**, Anton font: SIL Open Font License 1.1 (`FightClub\ui\OFL-Anton.txt`).
 
 Full license texts are in `LICENSE.md` and `FightClub\THIRD-PARTY-NOTICES.txt`.
@@ -219,5 +286,9 @@ Full license texts are in `LICENSE.md` and `FightClub\THIRD-PARTY-NOTICES.txt`.
 Do not re-upload, redistribute, or reuse any part of this mod without permission.
 
 Fight Club VI is a single player mod. It includes no game files and is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
+
+My LibertyCity profile: [libertycity.net/user/eyedeuh](https://libertycity.net/user/eyedeuh/)
+
+**veil studios by eyedeuh**
 
 </div>
