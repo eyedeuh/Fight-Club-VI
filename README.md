@@ -4,7 +4,7 @@
 
 # FIGHT CLUB VI
 
-![Release](https://img.shields.io/badge/release-v0.6.0%20beta-b77ff0?style=for-the-badge&labelColor=555555)
+![Release](https://img.shields.io/badge/release-v0.9.17%20beta-b77ff0?style=for-the-badge&labelColor=555555)
 ![License](https://img.shields.io/badge/license-all%20rights%20reserved-8a2be2?style=for-the-badge&labelColor=555555)
 ![Story mode](https://img.shields.io/badge/story%20mode-only-1b1b20?style=for-the-badge&labelColor=555555)
 
@@ -23,6 +23,54 @@
 **[Watch the trailer](https://youtu.be/xQdVZmiSxWg)**
 
 </div>
+
+---
+
+<div align="center">
+
+## WHAT'S NEW IN 0.9.17
+
+</div>
+
+### FIGHT NIGHT
+
+✣ **A full house:** up to 58 people packed around every ring, in two rows, and the crowd actually sounds like one. `crowd_noise` sets how loud  
+✣ **The real cage:** The Cage uses the game's own fighting cage, with its doors lined up. If your game won't load it, a chain link fence goes up instead  
+✣ **Everybody walks in:** fighters come in from the doors or over the ropes at every club instead of showing up in the ring  
+✣ **No more waiting on a black screen:** you get a look at the club and the crowd while Abel sets up  
+✣ **The music plays every time:** the speaker and the cars are always told their station  
+
+### FIGHTERS
+
+✣ **No more fighters who only counter:** nobody counters everything anymore  
+✣ **Mix it up:** swing without stopping and a good fighter reads it and counters. Set `read_spam = 0` if you don't want that  
+✣ **They get better as you win:** the longer your streak, the tougher the next one. Lose and they ease off. `difficulty` goes from 0 (easy) to 2 (hard from the start)  
+✣ **They don't tire out so fast:** they used to run out of gas early and hang back  
+✣ **Fair knockouts:** a fighter with more than half his health left doesn't get counted out, so one throw or slam won't end it early  
+✣ **Getting up looks right:** knocked down fighters get up with the game's own animations instead of snapping to their feet  
+
+### CLEANER SCREEN
+
+✣ **Less on screen:** no more countdown or giant KNOCKOUT and WINNER art. Abel says "Square up." and the bell rings  
+✣ **His health is right next to him:** a slim bar with his name and record follows your opponent around the ring. Want it at the top of the screen? Set `health_on_him = 0`  
+✣ **The game's own subtitles and messages** for Abel, the texts and the payouts  
+
+### FIXES
+
+✣ **The crowd stays:** it used to thin out as a fight started, and half of it left in After Hours  
+✣ **Nobody jumps in:** sometimes a third guy joined the warm-up fights. He gets sent off now  
+✣ **Quiet during missions:** Abel, the markers and the texts stay away while you're on a story mission  
+✣ **Lighter loading:** the crowd comes in side by side instead of one at a time, and The Cage starts getting ready as you walk up  
+✣ **Easier on your FPS:** if the crowd slows your game down, detail far in the distance drops a little, the way the game does it for its own big crowds. Nobody in the crowd leaves  
+✣ **Get paid with Wardrobe Studio installed:** purses didn't pay out with both mods in  
+✣ **The fist emoji is back:** the gloves pin no longer takes its place in your texts  
+
+### IMPORTANT
+
+✣ **Updating on Vodka:** close the game and copy everything in the zip over the old files. The mod is `FightClub.asi` now. The zip also has a tiny `fight_club.dll` that replaces the old one, so let it overwrite. Don't keep the old one or you'll have two Fight Clubs running  
+✣ **Your record and settings stay**  
+✣ **Too heavy for your PC?** Set `crowd_size = 27` in `mods\FightClub\settings.ini`  
+✣ **LARP:** I play on Vodka, so this version hasn't been tested on LARP yet. If something's off there, let me know  
 
 ---
 
@@ -123,7 +171,7 @@
 ✣ **Four man:** you and three fighters in one ring, everyone against everyone. The last one standing takes the whole pot.  
 ✣ **After Hours:** won the whole card and still want more? Abel runs up to three extra fights for half the purse.  
 ✣ **Fighters with a style:** Brawlers press, Boxers pick their shots, Scrappers are fast but can't take one. They gas out, catch their breath and go desperate when they're losing.  
-✣ **Knockdowns:** stay down past the count and it's over. 5 seconds on a first knockdown, 3.5 on the second or when he's hurt.  
+✣ **Knockdowns:** a fighter under half his health who stays down past the count is out. 5 seconds on a first knockdown, 3.5 on the second.  
 ✣ **Fists only:** pull a weapon on someone and it's knocked out of their hands.  
 ✣ **Shirts off:** your top comes off when you step in, and goes back on when you leave.  
 ✣ **Cinematic camera:** the walkout, a slow push across the ring before the bell and a slow motion knockout.  
@@ -173,7 +221,7 @@
 </div>
 
 ✣ GTA VI **1.0.2.1** on PC through **Vodka** or **LARP**, with **ViceHook** loaded  
-✣ Tested on **Vodka 1.4.2** and **LARP 4.7.4**. Fight Club does nothing on other game builds.
+✣ 0.9.17 is tested on **Vodka RDNA**. LARP isn't tested with this version yet. Fight Club does nothing on other game builds.
 
 ---
 
@@ -189,19 +237,19 @@
 ### Vodka
 
 1. **Close the game.**
-2. From `FightClubVI-0.6.0-beta-VODKA.zip`, copy **`fight_club.dll`** and the **`FightClub`** folder into your Vodka folder's `mods\`, so you end up with `mods\fight_club.dll` and `mods\FightClub\`.
+2. From `FightClubVI-0.9.17-beta-VODKA.zip`, copy **`FightClub.asi`**, **`fight_club.dll`** and the **`FightClub`** folder into your Vodka folder's `mods\`. Let it overwrite the old `fight_club.dll`.
 3. Start the game and head to a Fight Club pin after 10 PM. Abel is waiting.
 
 ### LARP
 
 1. **Close the game.**
-2. Copy **`fight_club.dll`** into your LARP folder's `bin\mods\`.
-3. Copy the **`FightClub`** folder into your LARP folder's `mods\`, so you end up with `mods\FightClub\`.
-4. **On LARP VI:** grab `FightClubVI-0.6.0-beta-LARP-VI.zip` instead and extract it straight into your LARP folder. Its `bin\` and `mods\` folders put everything in place, gloves map icon included.
+2. From `FightClubVI-0.9.17-beta-LARP.zip`, copy **`fight_club.dll`** from its `bin\mods\` into your LARP folder's `bin\mods\`.
+3. Copy the **`FightClub`** folder from its `mods\` into your LARP folder's `mods\`, so you end up with `mods\FightClub\`.
+4. **On LARP VI:** extract `FightClubVI-0.9.17-beta-LARP.zip` straight into your LARP folder instead. Its `bin\` and `mods\` folders put everything in place, gloves map icon included.
 5. Start the game and head to a Fight Club pin after 10 PM. Abel is waiting.
 
 ✣ **Update:** close the game and copy the new files over the old ones. Your record and settings stay. If you made your own changes to `venues.txt`, keep a copy first.  
-✣ **Uninstall:** close the game and delete `fight_club.dll` and the `FightClub` folder (and on LARP VI, the `32858a72a9feb2b4_...fightclub_gloves.dds` file in `bin\texture-replace\`).
+✣ **Uninstall:** close the game and delete `FightClub.asi`, `fight_club.dll` and the `FightClub` folder (and on LARP VI, the `32858a72a9feb2b4_...fightclub_gloves.dds` file in `bin\texture-replace\`).
 
 ---
 
@@ -218,6 +266,13 @@ Everything lives in `mods\FightClub\settings.ini`.
 | `ui_scale` | Size of Fight Club's screens (0.3 to 1.5) | `0.6` |
 | `fights_per_night` | Fights on a card (0 = by your rank, 3 to 6) | `0` |
 | `crowd_size` | People around the ring (0 = by the venue) | `0` |
+| `clean_ui` | The cleaner screen (0 = the older, bigger one) | `1` |
+| `packed_crowd` | People packed around the ring | `1` |
+| `far_saver` | Less detail in the distance when the crowd slows the game down | `1` |
+| `crowd_noise` | The sound of the crowd (0 off, 1 full) | `0.67` |
+| `difficulty` | 0 easy, 1 they get better as you win, 2 hard from the start | `1` |
+| `read_spam` | Good fighters counter when you swing without stopping | `1` |
+| `health_on_him` | His health bar follows him (0 = top of the screen) | `1` |
 | `commentary` | Abel talks during the night | `1` |
 | `fight_cam` / `ko_cam` | Cinematic intro and slow motion knockout | `1` |
 | `hit_stop` | A split second freeze on heavy shots | `1` |
@@ -243,8 +298,7 @@ Everything lives in `mods\FightClub\settings.ini`.
 </div>
 
 ✣ **Screens gone after Alt+Tab or in borderless:** there's a fix. Close the game, open `ViceHook.ini` (next to `ViceHook.dll`, make it if it isn't there) and add these two lines at the bottom: `[overlay]` and under it `in_frame=1`. Tested on Vodka. If you also run Muzzle Blast, pick one or the other, the two together can cut your frames in half during gunfights.  
-✣ **The warehouse speaker:** it doesn't make a sound inside the warehouse, so the music there comes from the cars.  
-✣ **The warehouse cage:** sometimes slow to load. Abel tells you they're still setting up.  
+✣ **The Cage:** if the game won't load its cage, the ring gets a fence instead.  
 ✣ **Purses with $0 on you:** the game can only add to cash you already carry, so the purse is held until you have cash, or goes to your BuckMe at the end of the night.  
 ✣ **Recording:** Fight Club's screens show up when you capture the whole display, not when you capture just the game window.
 
@@ -254,8 +308,8 @@ Everything lives in `mods\FightClub\settings.ini`.
 
 ## FOUND A BUG?
 
-Open an [issue](../../issues) and attach `logs\fight_club.log` from your Vodka or LARP folder.  
-It records every fight in detail, so it usually shows exactly what happened.
+Open an [issue](../../issues) and tell me which club you were at, what happened and which other mods you run.  
+A clip helps a lot.
 
 ---
 
